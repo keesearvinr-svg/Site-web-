@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!-- Page web du Restaurant Le Gourmet -->
+
+<<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Le Gourmet</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Styles personnalisés pour le thème Restaurant */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .menu-img {
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =============== SECTION NAVIGATION =============== -->
+    <!-- Barre de navigation sticky avec liens de navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Le Gourmet</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =============== SECTION HÉROS =============== -->
+    <!-- Bannière d'accueil avec image de fond et texte principal -->
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Bienvenue chez Le Gourmet</h1>
+            <p class="lead">Une expérience culinaire inoubliable</p>
+            <a href="#menu" class="btn btn-warning btn-lg mt-3">Voir le Menu</a>
+        </div>
+    </header>
+
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Notre Menu</h2>
+            <div class="row g-4"> <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" class="card-img-top menu-img" alt="Pizza">
+                        <div class="card-body">
+                            <h5 class="card-title">Pizza Artisanale</h5>
+                            <p class="card-text">Tomates fraîches, mozzarella di bufala et basilic.</p>
+                            <h6 class="text-primary fw-bold">15.00 €</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" class="card-img-top menu-img" alt="Burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Burger Gourmet</h5>
+                            <p class="card-text">Bœuf wagyu, fromage cheddar vieilli et sauce maison.</p>
+                            <h6 class="text-primary fw-bold">18.00 €</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87" class="card-img-top menu-img" alt="Salade">
+                        <div class="card-body">
+                            <h5 class="card-title">Salade César</h5>
+                            <p class="card-text">Romaine croquante, parmesan et croûtons à l'ail.</p>
+                            <h6 class="text-primary fw-bold">12.00 €</h6>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== SECTION À PROPOS =============== -->
+    <!-- Présentation du restaurant avec historique et image -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6 mb-4 mb-md-0">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de" class="img-fluid rounded shadow" alt="Intérieur restaurant">
+                </div>
+                <div class="col-12 col-md-6">
+                    <h3>Notre Histoire</h3>
+                    <p>Fondé en 2010, Le Gourmet s'engage à n'utiliser que des ingrédients locaux et de saison. Notre chef passionné réinvente les classiques pour votre plaisir.</p>
+                    <p>Nous croyons que la nourriture est un art qui se partage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== SECTION CONTACT =============== -->
+    <!-- Formulaire de contact avec champs email, nom et message -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <h2 class="text-center mb-4">Contactez-nous</h2>
+                    <form>
+                        <!-- Champ Nom -->
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom</label>
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom">
+                        </div>
+                        <!-- Champ Email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="nom@exemple.com">
+                        </div>
+                        <!-- Champ Message -->
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4"></textarea>
+                        </div>
+                        <!-- Bouton d'envoi -->
+                        <button type="submit" class="btn btn-dark w-100">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== SECTION PIED DE PAGE =============== -->
+    <!-- Footer avec copyright et liens réseaux sociaux -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2023 Restaurant Le Gourmet. Tous droits réservés.</p>
+            <div class="mt-2">
+                <span class="mx-2">Facebook</span> | <span class="mx-2">Instagram</span>
+            </div>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
